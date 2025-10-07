@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;    
+}
+
+
+.navbar{
+    background-color: rgb(6, 248, 248);
+    color: aliceblue;
+    margin-top: 0px;
+}
+.cover{
+    height: 400px;
+    margin: 10px;
+    border-radius: 20px;
+    background-image: url(main.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+.cover h1{
+    color: lab(100% 0.01 -0.01 / 0.81); 
+       
+}
