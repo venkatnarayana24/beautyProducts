@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;    
+}
+
+
+.navbar{
+    background-color: #FFA4A4;
+}
+.container-fluid a{
+    padding: 10px;
+    color: #BADFDB;
+    font-weight:bolder;
+}
+.dropdown-item:hover{
+    background-color: #FFA4A4;
+}
+.container-fluid a:hover{
+    background-color: #FFBDBD;
+    color:#FCF9EA;
+    border-radius: 15px;
+    
+}
+.cover{
+    height: 400px;
+    margin: 10px;
+    border-radius: 20px;
+    background-image: url(main.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+.search {
+    width: 300px;
+    height: 35px;
+    border: 2px solid rgba(0, 0, 0, 0.381);
+    padding: 1px;
+    padding-left: 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search input[type="search"] {
+    border: none;              /* removes border */
+    outline: none;             /* removes default blue focus outline */
+    height: 30px;
+    width: 255px;
+    background: transparent;   /* blends with parent */
+}
+
+.search i {
+    color: gray;
+} 
+
+
+.heading {
+  color: #ff6993;
+  font-weight: 600;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+}
+
+
+#Payment {
+  background-color: #fff;
+  border-radius: 15px;
+  max-width: 650px;
+  margin: 50px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px 40px;
+}
+
+#Payment form .input-group-text {
+  background-color: #ffebef;
+  border: none;
+  color: #ff6993;
+  font-weight: 500;
+}
+
+#Payment form .form-control {
+  border: 1px solid #ffd6de;
+  border-left: none;
+}
+
+#Payment form .form-control:focus {
+  box-shadow: 0 0 6px rgba(255, 105, 147, 0.5);
+  border-color: #ff6993;
+}
+
+/* Pay Button */
+#Payment button {
+  width: 100%;
+  background-color: #ff6993;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+  transition: 0.3s;
+}
+
+#Payment button:hover {
+  background-color: #ff507b;
+  box-shadow: 0 4px 10px rgba(255, 80, 123, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #Payment {
+    padding: 20px;
+    margin: 30px 15px;
+  }
+
+  .search input {
+    width: 160px;
+  }
+}
